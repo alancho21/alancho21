@@ -1,19 +1,20 @@
-# 👋 Hola, soy Alan Samperio Aguirre
-**Ingeniero de Software | Desarrollador Salesforce & Full-Stack**
+# Hi, I'm Alan Samperio Aguirre 👋
 
-Soy un Ingeniero de Software egresado de la Universidad Politécnica de Pachuca (UPP). Me especializo en construir arquitecturas escalables, tanto en el ecosistema **Salesforce** (Apex, LWC, fflib) como en desarrollos **Full-Stack** (React, Node.js, Laravel). 
+**Junior Software Engineer | Salesforce & Full-Stack Developer**
 
-Me apasiona resolver problemas complejos de lógica de negocio, optimizar flujos de datos e integrar APIs de terceros (como Twilio y pasarelas de pago).
+Software Engineering graduate from Universidad Politécnica de Pachuca (UPP). I build clean, maintainable web applications and enterprise solutions across the **Salesforce ecosystem** (Apex, LWC, fflib) and modern **Full-Stack** stacks (React, TypeScript, Node.js, Laravel).
 
-### 🛠️ Tecnologías y Herramientas
-- **Ecosistema Salesforce:** Apex, Lightning Web Components (LWC), SOQL/SOSL, fflib Enterprise Patterns, Salesforce CLI.
-- **Frontend:** React.js, Next.js, Tailwind CSS, Jetpack Compose (Android).
-- **Backend & Bases de Datos:** Node.js, Deno (Supabase Edge Functions), PHP (Laravel), MongoDB, MySQL.
-- **Integraciones:** REST APIs, Twilio TaskRouter/Voice, Mercado Pago Checkout Pro.
+### 🛠️ Tech Stack & Tools
+- **Salesforce:** Apex, Lightning Web Components (LWC), SOQL, fflib Apex Common, Operating Hours, Salesforce CLI (SFDX).
+- **Frontend:** React, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3, Jetpack Compose (Android).
+- **Backend & Databases:** Node.js, PHP (Laravel), MySQL, MongoDB, SQL Server.
+- **Integrations & Tools:** REST/SOAP APIs, Twilio (Voice, WhatsApp & TaskRouter), Git/GitHub, Postman, Cloudflare Pages.
 
-### 🚀 Experiencia Destacada
-- **Desarrollo en Salesforce:** Arquitectura de integración para enrutamiento de llamadas y configuración de horarios dinámicos utilizando Apex y LWC (IZEI CG).
-- **Sistemas de Gestión Comercial:** Desarrollo de Puntos de Venta (POS) e inventarios para cafeterías y empresas de extracción mineral.
-- **Minería de Datos:** Implementación de algoritmos genéticos desde cero para modelos de regresión lineal.
+### 🚀 Highlighted Experience
+- **Salesforce Development (IZEI CG):** Built LWC interfaces, modular Apex logic (`fflib`), Operating Hours configurations, and Twilio Voice/WhatsApp integrations for the Reach Voice platform.
+- **Web & Commercial Projects:** Developed full-stack POS/inventory systems and responsive commercial websites using React, TypeScript, Laravel, and Android (Kotlin).
 
-📫 **Contacto:** [alansamp2004@gmail.com] | [www.linkedin.com/in/alan-samperio-aguirre-82448a1a9]
+### 📫 Connect with me
+- **Email:** [alansamp2004@gmail.com](mailto:alansamp2004@gmail.com)
+- **LinkedIn:** [linkedin.com/in/alan-samperio-aguirre](https://www.linkedin.com/in/alan-samperio-aguirre)
+- **Trailhead:** [salesforce.com/trailblazer/alan-samperio-aguirre](https://www.salesforce.com/trailblazer/alan-samperio-aguirre)
